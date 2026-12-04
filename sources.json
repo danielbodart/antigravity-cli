@@ -1,16 +1,16 @@
 {
-  "version": "1.5.23",
-  "build": "4790387785728000",
+  "version": "1.5.24",
+  "build": "5270640559783936",
   "sources": {
     "x86_64-linux": {
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.23-4790387785728000/linux-x64/cli_linux_x64.tar.gz",
-      "hash": "sha512-zE458bReqBD/67BhbQ1BEgJGJCkHj8lb1wypRPbZhFxVsHwqdoEHsZRgqot83YPsaJTQUNQ+ulbc7jZBTKiDlw==",
-      "size": 105384468
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.24-5270640559783936/linux-x64/cli_linux_x64.tar.gz",
+      "hash": "sha512-ADZiiVedHjDmWouY//9Z7ek488L68LIWcB4sePDptxQGAmqT/O2GrsmHRuUvTFCc9/WiqWgx0EQd4fNNoeIP5A==",
+      "size": 105998435
     },
     "aarch64-linux": {
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.23-4790387785728000/linux-arm/cli_linux_arm64.tar.gz",
-      "hash": "sha512-iMriVhE/MyYKa/8hjCPmlyTwfS5ipQY3sBlbUIKr1z59IYn95Y7X7o1gFLFyDnH+q1KfmjV53cJoNMPJ7uqk4w==",
-      "size": 96008628
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.24-5270640559783936/linux-arm/cli_linux_arm64.tar.gz",
+      "hash": "sha512-U0nM7D17r8NsvdBiN6GQcXwk31cojLzCZjb+xLnS82b/czfMHGTFDgKK0lHeKkjhuDuqoGgvunkh5eMUmTYYbA==",
+      "size": 96577919
     }
   }
 }
