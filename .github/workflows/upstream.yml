@@ -130,11 +130,13 @@ jobs:
           # version is the short one (1.5.13) and the build suffix is only in
           # the download URL, so the tag is v<version>. If Google ever
           # republishes a version under a new build, that tag is taken and
-          # the new one carries the build too, rather than failing the
-          # release or moving a tag someone has pinned.
+          # the new one carries the build too (v1.5.13.5999302598852608),
+          # rather than failing the release or moving a tag someone has pinned.
+          # Digits and dots only, so it sorts between its neighbours and tools
+          # that follow v[0-9.]+ tags still see it.
           tag="v$VERSION"
           if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
-            tag="v$VERSION-$BUILD"
+            tag="v$VERSION.$BUILD"
           fi
           git tag -a "$tag" -m "antigravity-cli $VERSION (build $BUILD)"
           git push origin "$tag"

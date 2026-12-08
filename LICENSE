@@ -22,7 +22,6 @@ SOFTWARE.
 
 ---
 
-This license covers the Nix packaging in this repository only. Claude Desktop
-itself is proprietary software owned by Anthropic PBC and is governed by
-Anthropic's Consumer Terms of Service:
-https://www.anthropic.com/legal/consumer-terms
+This license covers the Nix packaging in this repository only. The Antigravity
+CLI itself is proprietary software owned by Google and is governed by Google's
+own terms.

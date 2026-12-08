@@ -128,7 +128,7 @@ Google's version is `major.minor.patch`; the long number after it in the
 tarball's URL (`1.5.13-5999302598852608`) is a build id, kept in
 `sources.json` as `build`. The tag is the short version. If Google ever
 republishes a version under a new build, that tag is already taken, and the new
-one is `v<version>-<build>` instead of moving a tag someone may have pinned.
+one is `v<version>.<build>` instead of moving a tag someone may have pinned.
 
 Nothing about updating this repository changes what you get when you pin a
 tag. `nix flake update` is still the only thing that moves your version.
