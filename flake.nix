@@ -2,7 +2,7 @@
   description = "Google's Antigravity CLI (agy) for Linux, pinned to Google's release feed and cross-checked against the bytes";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
 
   # Offered, not imposed. Nix applies these only for a trusted user, and

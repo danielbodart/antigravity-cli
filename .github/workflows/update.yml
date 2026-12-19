@@ -1,7 +1,7 @@
 name: Weekly update
 
 # The weekly update every danielbodart repository has, Sunday 21:23 UTC. It
-# moves every flake input (nixpkgs, on nixos-26.05). There is no mise
+# moves every flake input (nixpkgs, on nixos-unstable). There is no mise
 # toolchain, language dependency or base image to move: Nix is this
 # repository's only channel, repackaging a vendor tarball. New upstream
 # versions of the CLI are polled hourly by upstream.yml, which is what tags and
